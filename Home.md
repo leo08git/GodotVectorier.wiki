@@ -1,1 +1,1 @@
-Welcome to the GodotVectorier wiki!
+# GodotVectorier wiki
