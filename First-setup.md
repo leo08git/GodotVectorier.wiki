@@ -2,7 +2,8 @@ The first thing you want to do after booting GodotVectorier on Godot Editor is s
 Then set the ``game_folder`` parameter to your Vector's game folder.
 
 You should have something like
-```{
+```
+{
 	"game_folder" : "C:/Program Files (x86)/Steam/steamapps/common/Vector" ,
 	"textures_folder" : "res://user/Resource/GameTextures/" ,
 	"objects_folder" : "" ,
