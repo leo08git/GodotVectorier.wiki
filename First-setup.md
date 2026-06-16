@@ -23,3 +23,5 @@ This should open file explorer at the Vector's game folder location, copy its lo
 (If you don't know how, you can simply click the address field at the top and copy.)
 
 <img width="616" height="435" alt="imagem" src="https://github.com/user-attachments/assets/3437c547-05ca-4a86-ab0c-dd2b99acee50" />
+
+**Override all `\` to `/` if you copy from the address field.**
