@@ -7,4 +7,4 @@ R: We just have a LOT of images for Godot to load.
 ***
 
 <div align=center>Upon booted, the project should be looking like this...</div>
-<img width="1440" height="854" alt="BootedProject" src="https://github.com/user-attachments/assets/d2204d98-5d22-41a1-ab75-99614e5ec5c8" />
+<img width="1440" height="853" alt="imagem" src="https://github.com/user-attachments/assets/1c2219c1-4af2-4e8d-9ed0-d92493e30353" />
