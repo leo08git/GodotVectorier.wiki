@@ -22,7 +22,7 @@ cameraFollow _$Model
 
 In our trigger command, simple, readable and easy to understand, no?
 
-- the $noLoops notation
+## the $noLoops notation
 Insert this notation in the beggining line, this will create a single loop and you don't need to add loops.
 ```
 $noLoops
