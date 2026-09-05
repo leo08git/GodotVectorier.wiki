@@ -47,4 +47,27 @@ setTimer <Frames> // Sets a timer, when that timer ends, all loops with the Time
 setVariable <Name> <Value>
 pressKey <Up|Down|Left|Right> <Model> // Presses a specified key in <Model>
 transform <Id> // Triggers a transform with specified <Id>
-wait <Frames> // Waits <Frames> before the next action.```
+wait <Frames> // Waits <Frames> before the next action.
+```
+
+
+# the $noLoops notation
+Insert this notation in the beggining line, this will create a single loop and you don't need to add loops.
+```
+$noLoops
+var $AI = 0
+cameraFollow _$Model
+```
+=
+```
+<Init>
+ <SetVariable Name="$AI" Value="0"/>
+</Init>
+<Loop>
+ <Actions>
+  <Camera Follow="_$Model"/>
+ </Actions>
+</Loop>
+```
+
+Not that life changing of a notation but it is here :)
