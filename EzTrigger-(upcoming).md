@@ -22,7 +22,29 @@ cameraFollow _$Model
 
 In our trigger command, simple, readable and easy to understand, no?
 
-Cheatsheet:
+- the $noLoops notation
+Insert this notation in the beggining line, this will create a single loop and you don't need to add loops.
+```
+$noLoops
+var $AI = 0
+cameraFollow _$Model
+```
+=
+```
+<Init>
+ <SetVariable Name="$AI" Value="0"/>
+</Init>
+<Loop>
+ <Actions>
+  <Camera Follow="_$Model"/>
+ </Actions>
+</Loop>
+```
+
+Not that life changing of a notation but it is here :)
+
+
+# Cheatsheet:
 ```activate <ActionID>
 appendValue <Name> <Value> // Appends a value to a variable
 cameraFollow <Model> // Commands the camera to follow said model, use _$Model to reference the model who's triggering said command.
@@ -49,25 +71,3 @@ pressKey <Up|Down|Left|Right> <Model> // Presses a specified key in <Model>
 transform <Id> // Triggers a transform with specified <Id>
 wait <Frames> // Waits <Frames> before the next action.
 ```
-
-
-# the $noLoops notation
-Insert this notation in the beggining line, this will create a single loop and you don't need to add loops.
-```
-$noLoops
-var $AI = 0
-cameraFollow _$Model
-```
-=
-```
-<Init>
- <SetVariable Name="$AI" Value="0"/>
-</Init>
-<Loop>
- <Actions>
-  <Camera Follow="_$Model"/>
- </Actions>
-</Loop>
-```
-
-Not that life changing of a notation but it is here :)
