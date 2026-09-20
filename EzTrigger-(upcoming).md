@@ -71,3 +71,23 @@ pressKey <Up|Down|Left|Right> <Model> // Presses a specified key in <Model>
 transform <Id> // Triggers a transform with specified <Id>
 wait <Frames> // Waits <Frames> before the next action.
 ```
+
+---
+
+## Events
+
+ use the `event` keyword followed by the event name.\
+ Example input: `event Enter`\
+ Example output: `<Enter/>` in the output trigger xml's `Events` block\
+ Format: `event <eventName>`
+
+---
+
+## Condition checking
+
+ use the `if` keyword followed by the value to be compared, the operator and the value to compare with.\
+ Example input: `if ?getModel[Player].worldPositionX > ?getModel[Hunter].worldPositionX`\
+ Example output: `<Greater Value1="?getModel[Player].worldPositionX" Value2="?getModel[Hunter].worldPositionX"/>` in the output trigger xml's `Conditions` block\
+ You can use the `=`, `<` and `>` operators.\
+ Format: `if <value> = <value2>`\
+ And that should be everything.
