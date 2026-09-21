@@ -1,4 +1,4 @@
-_**EzTrigger**_ is a upcoming system on GodotVectorier beta 1.2 that makes life easier for those who make use of triggers.
+_**EzTrigger**_ is a system since GodotVectorier beta 1.2 that makes life easier for those who make use of triggers.
 In simple terms, EzTrigger offers the user a easier language to code triggers in, then automatically converts that to the correct format.
 
 Instead of typing
