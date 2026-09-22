@@ -1,3 +1,5 @@
+**(Since GodotVectorier 1.2's release, the project has a settings panel, use that instead)**
+
 The first thing you want to do after booting GodotVectorier on Godot Editor is search for the ****settings.json**** file.
 Then set the ``game_folder`` parameter to your Vector's game folder.
 
